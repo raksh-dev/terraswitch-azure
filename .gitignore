@@ -1,0 +1,43 @@
+# ---- Terraform ----
+# Local state & backups (state can contain secrets — NEVER commit)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Provider binaries & module cache
+.terraform/
+.terraform.tfstate.lock.info
+
+# Variable files that may contain secrets.
+# Commit only sanitized example files (e.g. terraform.tfvars.example).
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Plan output files (can embed sensitive values)
+*.tfplan
+tfplan*
+
+# Override files (usually local experiments)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config with credentials
+.terraformrc
+terraform.rc
+
+# ---- General ----
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
+.vscode/
+.idea/
+PROJECT_OVERVIEW.md

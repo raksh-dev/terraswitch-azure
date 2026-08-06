@@ -1,0 +1,18 @@
+# Copy to terraform.tfvars (git-ignored) and fill in real values,
+# or export as environment variables instead:
+#   export TF_VAR_kv_admin_object_id="00000000-0000-0000-0000-000000000000"
+#   export TF_VAR_allowed_ip_ranges='["203.0.113.10/32"]'
+
+project = "tfdemo"
+
+# Optional: extra tags
+tags = {
+  owner       = "platform-team"
+  cost_center = "1234"
+}
+
+# Optional: Azure AD object ID for Key Vault admin (defaults to the caller)
+# kv_admin_object_id = "00000000-0000-0000-0000-000000000000"
+
+# Optional: your public IP so you can reach Storage/Key Vault through the firewall
+# allowed_ip_ranges = ["203.0.113.10/32"]
